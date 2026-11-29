@@ -2,6 +2,7 @@
 
 namespace Sunnysideup\ElementalToc;
 
+use SunnySideUp\ElementalToC\ElementToC;
 use DNADesign\Elemental\Models\ElementContent;
 use SilverStripe\Forms\FieldList;
 use SilverStripe\Forms\HTMLEditor\HTMLEditorField;
@@ -59,7 +60,7 @@ class ElementToc extends ElementContent
 
     public function getHTML()
     {
-        return $this->renderWith("SunnySideUp\\ElementalToC\\ElementToC");
+        return $this->renderWith(ElementToC::class);
     }
 
     public function getType()
