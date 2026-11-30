@@ -52,7 +52,7 @@ class ElementToc extends ElementContent
         return parent::getCMSFields();
     }
 
-    protected function getToc()
+    public function getToc()
     {
         return $this->Parent()
             ->Elements()
