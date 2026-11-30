@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace Sunnysideup\ElementalToc;
 
 use SunnySideUp\ElementalToC\ElementToC;
@@ -24,7 +26,7 @@ class ElementToc extends ElementContent
 
     private static $plural_name = 'tables of contents';
 
-    private static $description = 'Table of Contents for Blocks';
+    private static $class_description = 'Table of Contents for Blocks';
 
     private static $db = [
         'WithNumbers' => 'Boolean',
