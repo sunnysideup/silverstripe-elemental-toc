@@ -8,11 +8,11 @@
 [![License](https://poser.pugx.org/sunnysideup/elemental-toc/license)](https://packagist.org/packages/sunnysideup/elemental-toc)
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/elemental-toc/d/monthly)](https://packagist.org/packages/sunnysideup/elemental-toc)
 
-## Documentation
+## TL;DR
 
-* [Developer Docs](docs/en/INDEX.md)
-* [User Guide](docs/en/userguide.md)
-* [API Docs](http://docs.ssmods.com/sunnysideup/elemental-toc/classes.xhtml)
+### Elemental Table of Contents button
+
+You dont need to do anything special to install this.
 
 ## Requirements
 
